@@ -1,78 +1,32 @@
-﻿# Contributor Covenant Code of Conduct
+﻿# 行为准则
 
-## Our Pledge
+## 我们的承诺
 
-In the interest of fostering an open and welcoming environment, we as
-contributors and maintainers pledge to making participation in our project and
-our community a harassment-free experience for everyone, regardless of age, 
-body size, disability, ethnicity, sex characteristics, gender identity and 
-expression, level of experience, education, socio-economic status, nationality,
-personal appearance, race, religion, or sexual identity and orientation.
+为了营造开放、友好、互相尊重的开源社区环境，本项目的维护者与贡献者承诺：无论年龄、体型、残障、种族、性别、经验水平、教育背景、社会经济地位、国籍或宗教信仰，参与本项目的每个人都应获得无骚扰、平等且友善的交流体验。
 
-## Our Standards
+## 我们的行为标准
 
-Examples of behavior that contributes to creating a positive environment
-include:
+有助于营造积极社区环境的行为包括：
+- 使用友善、包容且专业的语言交流
+- 尊重不同的技术观点与使用经验
+- 虚心接受建设性的意见与改进建议
+- 关注对项目和用户最有利的方案
+- 对其他社区成员保持善意与耐心
 
-* Using welcoming and inclusive language
-* Being respectful of differing viewpoints and experiences
-* Gracefully accepting constructive criticism
-* Focusing on what is best for the community
-* Showing empathy towards other community members
+不可接受的行为包括：
+- 任何形式的侮辱、人身攻击或恶意贬低
+- 公开或私下的骚扰行为
+- 未经许可公开他人的隐私信息
+- 其他在开源与专业协作场景中明显不当的行为
 
-Examples of unacceptable behavior by participants include:
+## 维护者职责
 
-* The use of sexualized language or imagery and unwelcome sexual attention or
- advances
-* Trolling, insulting/derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or electronic
- address, without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
- professional setting
+项目维护者负责明确并执行本行为准则，对不符合本准则的评论、提交、议题（Issue）或拉取请求（Pull Request）有权采取删除、编辑或拒绝等措施，以维护健康的社区秩序。
 
-## Our Responsibilities
+## 适用范围
 
-Project maintainers are responsible for clarifying the standards of acceptable
-behavior and are expected to take appropriate and fair corrective action in
-response to any instances of unacceptable behavior.
+本行为准则适用于本仓库内的所有交流场景，包括但不限于 Issue、Pull Request、Release 讨论及代码评审。
 
-Project maintainers have the right and responsibility to remove, edit, or
-reject comments, commits, code, wiki edits, issues, and other contributions
-that are not aligned to this Code of Conduct, or to ban temporarily or
-permanently any contributor for other behaviors that they deem inappropriate,
-threatening, offensive, or harmful.
+## 反馈渠道
 
-## Scope
-
-This Code of Conduct applies both within project spaces and in public spaces
-when an individual is representing the project or its community. Examples of
-representing a project or community include using an official project e-mail
-address, posting via an official social media account, or acting as an 
-appointed representative at an online or offline event. Representation of 
-project may be further defined and clarified by project maintainers.
-
-## Enforcement
-
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the project team at Kenji.Mouri@outlook.com. All
-complaints will be reviewed and investigated and will result in a response that
-is deemed necessary and appropriate to the circumstances. The project team is
-obligated to maintain confidentiality with regard to the reporter of an 
-incident. Further details of specific enforcement policies may be posted 
-separately.
-
-Project maintainers who do not follow or enforce the Code of Conduct in good
-faith may face temporary or permanent repercussions as determined by other
-members of the project's leadership.
-
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant][homepage],
-version 1.4, available at
-https://www.contributor-covenant.org/version/1/4/code-of-conduct.html
-
-[homepage]: https://www.contributor-covenant.org
-
-For answers to common questions about this code of conduct, see
-https://www.contributor-covenant.org/faq
+如发现任何违反本行为准则的情况，请通过本仓库的 Issue 或私下联系仓库维护者反馈，我们将及时核实并处理。

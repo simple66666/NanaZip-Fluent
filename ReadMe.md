@@ -30,7 +30,27 @@
 
 ---
 
-## 二、下载与安装
+## 二、界面预览
+
+### 1. 主窗口（2345好压经典布局 + Windows 11 Fluent 风格）
+![主窗口界面](Docs/Screenshots/main_window.png)
+
+### 2. 压缩包内部浏览（500 文件压缩包流畅展示）
+![压缩包浏览界面](Docs/Screenshots/archive_browse.png)
+
+### 3. 现代化压缩与解压对话框
+| 添加到压缩包 | 提取压缩包 |
+|---|---|
+| ![压缩对话框](Docs/Screenshots/compress_dialog.png) | ![解压对话框](Docs/Screenshots/extract_dialog.png) |
+
+### 4. 单文件安装程序 — 压缩文件关联向导与状态报告
+| 设置压缩文件关联 | 安装完成与关联状态 |
+|---|---|
+| ![安装向导文件关联](Docs/Screenshots/setup_associations.png) | ![安装完成状态报告](Docs/Screenshots/setup_finish.png) |
+
+---
+
+## 三、下载与安装
 
 前往右侧 **[Releases 发布页](https://github.com/simple66666/NanaZip-Fluent/releases/latest)** 下载：
 
@@ -41,7 +61,7 @@
 
 ---
 
-## 三、从源码编译
+## 四、从源码编译
 
 本机环境要求：**Visual Studio 2022（桌面 C++ v143）** + **Windows SDK 10.0.22621.0 及以上**
 
@@ -61,7 +81,7 @@ cl /nologo /W4 /WX /O2 /MT /EHsc /utf-8 /std:c++20 /DUNICODE /D_UNICODE SetupMai
 
 ---
 
-## 四、致谢与开源协议
+## 五、致谢与开源协议
 
 - 感谢 [M2-Team/NanaZip](https://github.com/M2Team/NanaZip) 与 7-Zip 开源社区。
 - 本项目沿用原项目的 [MIT 开源协议](License.md)。

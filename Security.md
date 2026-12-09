@@ -1,85 +1,23 @@
-﻿# NanaZip Security Policy
+﻿# 安全策略
 
-NanaZip takes security seriously. Since NanaZip is not a full-time project,
-maintained by community volunteers with promising at least one major stable
-version per year, we have adopted the following development policies to
-minimize potential vulnerabilities.
+## 支持的版本
 
-## Support Scope
+当前仅对本仓库发布的最新版本提供安全更新与维护支持：
 
-In the current stage, NanaZip mainly cares about the vulnerability type of
-running unauthorized logics like shellcode, create new process, or etc. Other
-vulnerability types like crypto algorithm vulnerabilities will beyond NanaZip
-development team's abilities, and it will be the upstream issues in most
-scenarios.
+| 版本 | 是否支持安全更新 |
+|---|---|
+| `v1.0.0-fluent`（最新） | ✅ 支持 |
 
-## Support Policy
+## 安全设计原则
 
-- Only the latest stable and preview are supported.
-- If you met the security vulnerabilities caused by NanaZip dependencies, you
-  should also to report to the upstream if you can also reproduce that in the
-  upstream.
-- NanaZip development team will try their best to fix the issue because NanaZip
-  is a community-driven project.
+- 本项目基于 NanaZip / 7-Zip 核心引擎，保留原有的进程安全缓解措施与编解码安全隔离机制。
+- 安装程序 `NanaZipSetup.exe` 严格遵守 Windows 10/11 默认应用安全模型：仅注册合规的 ProgID、`OpenWithProgids`、`Capabilities` 与 `RegisteredApplications`，**绝不篡改受系统保护的 `UserChoice` 注册表项**。
+- 卸载程序仅清理本项目自身注册的信息与安装目录，不触碰其他软件或系统受保护设置。
 
-## Report Policy
+## 报告安全漏洞
 
-- Ensure the issue can be reproduced by the latest stable and/or preview of
-  NanaZip. Because NanaZip introduces several security mitigations, maybe the
-  issue you have found will not be reproduced.
-- Prefer making a fix PR directly because we believe you may have a better
-  workaround solution than us, but you need to follow the rules, which are
-  mentioned in https://github.com/M2Team/NanaZip/blob/main/CONTRIBUTING.md. You
-  should read that word by word first.
-  - To minimize the vulnerability window, please coordinate with the NanaZip
-    maintainers to publish the fixed source code, fixed release and advisory
-    at the same time. This is especially important for high-severity
-    vulnerabilities (e.g. path traversal or code execution).
-- If you don't want to make a fix PR directly, you need to provide a Proof of
-  Concept (maybe a document, or samples) for that before you using private
-  vulnerability reporting feature provided by GitHub, read 
-  https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability
-  for more information.
-  - You should provide PoC files directly, instead of generators source code
-    only, which will be easier for us to reproduce and save to test assets.
-  - We highly suggest you provide the fix logic source code snippets to help us
-    to fix issues correctly. Because many related issues are hard for us to
-    imagine how to fix them properly. This can make you and us save much time.
-- We will request CVEs for vulnerabilities introduced by our own code as part of
-  our security process. We may also publish fixes, advisories and/or request
-  CVEs for vulnerabilities in upstream code in the following cases:
-  - If the vulnerability is not reachable in upstream (e.g. because of build
-    configuration);
-  - If the issue has been fixed upstream without a security advisory;
-  - If a CVE or fix has not been published upstream 90 days after we've been
-    notified of the vulnerability.
-  - In these cases, we will provide information related to the upstream issue in
-    our advisory.
+如果您在本项目的界面代码、安装程序或相关组件中发现安全漏洞：
 
-## Design Policy
-
-### Principle of least privilege
-
-Read https://en.wikipedia.org/wiki/Principle_of_least_privilege if you don't
-know what is the principle of least privilege.
-
-NanaZip follows the principle of least privilege with considering the user
-requirements and experience. So, here are some policies we are using.
-
-- Enable several security mitigations to reduce the attack surface.
-  - Disable dynamic code generation in Release builds for scenarios without
-    isolations prevents generating malicious code at runtime.
-  - Disable child process creation if the component doesn't need that. For
-    example, NanaZip CLI and Self Extracting Executables. (Except installer mode
-    of Self Extracting Executables, which compiled binaries is not provided in
-    the NanaZip MSIX package.)
-- Prefer the isolation mechanisms without exposing native platform details like
-  WebAssembly for hosting untrusted third-party contents like external plugins.
-
-### AMAP strategy
-
-AMAP a.k.a. As Microsoft As Possible.
-
-NanaZip will use more implementations from Windows APIs, especially the
-cryptographic algorithm implementations, which can reduce the attack surface
-and the binary size.
+1. 请勿在公开 Issue 中直接披露可被利用的细节。
+2. 请通过 GitHub 仓库的 **Security Advisories（安全公告）** 私密报告，或直接联系仓库维护者说明复现步骤与影响范围。
+3. 我们将在收到报告后尽快核实并发布修复版本。

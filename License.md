@@ -1,4 +1,25 @@
-﻿# NanaZip License
+﻿# NanaZip 现代版 开源许可证说明（MIT License）
+
+本软件基于开源项目 **NanaZip** 与 **7-Zip** 构建，各部分代码遵循以下开源许可协议：
+
+1. **本项目新增代码及 NanaZip 原创代码**（含现代化 Fluent 界面与 `NanaZipSetup.exe` 安装程序，不含第三方库及 7-Zip 衍生代码）：采用 **MIT 开源许可证**。
+2. **NanaZip 图标与徽标资源**（位于 `Assets` 目录）：采用 **CC BY-ND 4.0 许可协议**。
+3. **7-Zip 及其衍生代码**（位于各 `SevenZip` 目录）：遵循 **7-Zip 开源许可证**（主要为 GNU LGPL）。
+4. **第三方编解码库**：各自遵循其原始开源许可协议。
+
+### MIT 许可证（中文参考译文）
+
+特此免费授予任何获得本软件副本及相关文档文件（下称“软件”）的人不受限制地处置该软件的权利，包括但不限于使用、复制、修改、合并、发布、分发、再许可和/或出售该软件副本的权利，以及允许获得该软件的人这样做，但须满足以下条件：
+
+上述版权声明和本许可声明应包含在该软件的所有副本或主要部分中。
+
+本软件按“原样”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定用途适用性及非侵权担保）。在任何情况下，作者或版权持有人均不对因本软件或本软件的使用或其他交易而产生的任何索赔、损害或其他责任承担责任。
+
+---
+
+*(以下为上游 NanaZip 与第三方组件原始法律许可原文，按开源合规要求完整保留)*
+
+# NanaZip License
 
 For giving the maximum respect for the upstream projects and following the 
 philosophy about open-source software from Kenji Mouri (MouriNaruto), the one
