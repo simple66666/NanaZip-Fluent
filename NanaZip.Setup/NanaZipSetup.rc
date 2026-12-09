@@ -1,0 +1,8 @@
+#include <Windows.h>
+
+#define IDI_SETUP_ICON   101
+#define IDR_PAYLOAD_ZIP  201
+
+IDI_SETUP_ICON   ICON    "..\\Assets\\NanaZip.ico"
+IDR_PAYLOAD_ZIP  RCDATA  "..\\..\\NanaZip_Fluent_x64_TestRelease.zip"
+1                RT_MANIFEST "NanaZipSetup.manifest"
